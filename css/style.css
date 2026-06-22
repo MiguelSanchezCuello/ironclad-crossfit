@@ -1787,6 +1787,12 @@ header {
     --section-pad: 64px 16px;
   }
 
+  .instagram-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
   .hamburger {
     display: flex;
   }
