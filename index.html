@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Ironclad CrossFit — Denver's #1 CrossFit Gym | Stronger Than Yesterday
+    </title>
+    <meta
+      name="description"
+      content="Ironclad CrossFit in Denver, CO offers group CrossFit classes, Olympic weightlifting coaching, open gym access, and 1:1 nutrition coaching. Book your free intro class today."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-home">
+    <!-- ═══ NAVBAR ═══════════════════════════════════════════ -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+          <a
+            href="index.html"
+            class="nav-logo"
+            aria-label="Ironclad CrossFit Home"
+          >
+            Ironclad <span>CrossFit</span>
+          </a>
+
+          <ul class="nav-links" role="list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-lime nav-cta"
+                >Book Intro Class</a
+              >
+            </li>
+          </ul>
+
+          <button
+            class="hamburger"
+            aria-label="Toggle mobile menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-lime">Book Intro Class</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ═══ HERO ══════════════════════════════════════════════ -->
+      <section class="hero" aria-label="Hero banner">
+        <div class="container">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Denver, CO &mdash; Est. 2018</p>
+            <h1>Stronger<br /><em>Than</em><br />Yesterday</h1>
+            <p>
+              Ironclad CrossFit isn't just a gym — it's a community of athletes
+              who show up, push limits, and hold each other accountable. Capped
+              classes. Elite coaching. Real results.
+            </p>
+            <div class="hero-buttons">
+              <a href="contact.html" class="btn btn-lime"
+                >Book Your Free Intro Class</a
+              >
+              <a href="services.html" class="btn btn-ghost">Explore Programs</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ STATS BAR ══════════════════════════════════════════ -->
+      <section class="stats-bar" aria-label="Gym highlights">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-number" data-count="12" data-suffix="">12</span>
+              <span class="stat-label">Max Athletes Per Class</span>
+            </div>
+            <div class="stat-item">
+              <span
+                class="stat-number"
+                data-count="3"
+                data-prefix="#"
+                data-suffix=""
+                >3</span
+              >
+              <span class="stat-label">Years Voted Denver's #1 Gym</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="100" data-suffix="%"
+                >100%</span
+              >
+              <span class="stat-label">Coaches CrossFit L2+ Certified</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="24" data-suffix="/7"
+                >24/7</span
+              >
+              <span class="stat-label">Keycard Access for Members</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WEEKLY SCHEDULE ════════════════════════════════════ -->
+      <section class="section section-dark" aria-labelledby="schedule-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Weekly Schedule</span>
+            <h2 class="section-title">Find Your <span>Class</span></h2>
+            <p class="section-sub">
+              Six days a week, multiple time slots. Filter by class type and
+              find the session that fits your grind.
+            </p>
+          </div>
+
+          <!-- Tabs -->
+          <div
+            class="schedule-tabs"
+            role="tablist"
+            aria-label="Class type filter"
+          >
+            <button
+              class="tab-btn active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="tab-crossfit"
+              data-tab="tab-crossfit"
+              id="btn-crossfit"
+            >
+              CrossFit WOD
+            </button>
+            <button
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-weightlifting"
+              data-tab="tab-weightlifting"
+              id="btn-weightlifting"
+            >
+              Weightlifting
+            </button>
+            <button
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-opengym"
+              data-tab="tab-opengym"
+              id="btn-opengym"
+            >
+              Open Gym
+            </button>
+            <button
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-kids"
+              data-tab="tab-kids"
+              id="btn-kids"
+            >
+              Kids' Fitness
+            </button>
+          </div>
+
+          <!-- CrossFit WOD Panel -->
+          <div
+            class="tab-panel active"
+            id="tab-crossfit"
+            role="tabpanel"
+            aria-labelledby="btn-crossfit"
+          >
+            <div class="schedule-grid">
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Class</th>
+                    <th>Coach</th>
+                    <th>Mon</th>
+                    <th>Tue</th>
+                    <th>Wed</th>
+                    <th>Thu</th>
+                    <th>Fri</th>
+                    <th>Sat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>5:00 AM</td>
+                    <td class="class-name">Morning Grind WOD</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>6:00 AM</td>
+                    <td class="class-name">Rise &amp; Fire WOD</td>
+                    <td>Coach Jordan</td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>9:00 AM</td>
+                    <td class="class-name">Mid-Morning Metcon</td>
+                    <td>Coach Maya</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>12:00 PM</td>
+                    <td class="class-name">Lunch Hour WOD</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>4:30 PM</td>
+                    <td class="class-name">Afterwork Assault</td>
+                    <td>Coach Jordan</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>6:00 PM</td>
+                    <td class="class-name">Evening Grind WOD</td>
+                    <td>Coach Maya</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>8:00 AM</td>
+                    <td class="class-name">Weekend Warrior WOD</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                  <tr>
+                    <td>10:00 AM</td>
+                    <td class="class-name">Saturday Showdown WOD</td>
+                    <td>Coach Jordan</td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Weightlifting Panel -->
+          <div
+            class="tab-panel"
+            id="tab-weightlifting"
+            role="tabpanel"
+            aria-labelledby="btn-weightlifting"
+            aria-hidden="true"
+          >
+            <div class="schedule-grid">
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Class</th>
+                    <th>Coach</th>
+                    <th>Mon</th>
+                    <th>Tue</th>
+                    <th>Wed</th>
+                    <th>Thu</th>
+                    <th>Fri</th>
+                    <th>Sat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>7:00 AM</td>
+                    <td class="class-name">Barbell Club</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>5:30 PM</td>
+                    <td class="class-name">Clean &amp; Jerk Clinic</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>7:00 PM</td>
+                    <td class="class-name">Snatch Technique Lab</td>
+                    <td>Coach Alex</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-full">Full</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                  </tr>
+                  <tr>
+                    <td>9:00 AM</td>
+                    <td class="class-name">Saturday Barbell</td>
+                    <td>Coach Jordan</td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-closed">—</span></td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Open Gym Panel -->
+          <div
+            class="tab-panel"
+            id="tab-opengym"
+            role="tabpanel"
+            aria-labelledby="btn-opengym"
+            aria-hidden="true"
+          >
+            <div class="schedule-grid">
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th>Day(s)</th>
+                    <th>Session</th>
+                    <th>Hours</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Monday – Friday</td>
+                    <td class="class-name">Open Gym Access</td>
+                    <td>5:00 AM – 8:00 PM</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                  <tr>
+                    <td>Saturday – Sunday</td>
+                    <td class="class-name">Weekend Open Gym</td>
+                    <td>8:00 AM – 12:00 PM</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                  <tr>
+                    <td>Daily (Members)</td>
+                    <td class="class-name">24/7 Keycard Access</td>
+                    <td>Anytime</td>
+                    <td><span class="badge badge-open">Members Only</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p
+              style="
+                margin-top: 16px;
+                color: var(--color-gray);
+                font-size: 0.88rem;
+              "
+            >
+              * 24/7 keycard access is included with Unlimited and Founders
+              memberships.
+            </p>
+          </div>
+
+          <!-- Kids Panel -->
+          <div
+            class="tab-panel"
+            id="tab-kids"
+            role="tabpanel"
+            aria-labelledby="btn-kids"
+            aria-hidden="true"
+          >
+            <div class="schedule-grid">
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Class</th>
+                    <th>Ages</th>
+                    <th>Coach</th>
+                    <th>Days</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>4:00 PM</td>
+                    <td class="class-name">Junior Ironclad (Ages 8–12)</td>
+                    <td>8 – 12</td>
+                    <td>Coach Maya</td>
+                    <td>Tue / Thu</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                  <tr>
+                    <td>5:00 PM</td>
+                    <td class="class-name">Teen Strength &amp; Conditioning</td>
+                    <td>13 – 17</td>
+                    <td>Coach Jordan</td>
+                    <td>Mon / Wed / Fri</td>
+                    <td><span class="badge badge-open">Open</span></td>
+                  </tr>
+                  <tr>
+                    <td>9:30 AM</td>
+                    <td class="class-name">Saturday Youth WOD</td>
+                    <td>8 – 17</td>
+                    <td>Coach Maya</td>
+                    <td>Saturday</td>
+                    <td><span class="badge badge-full">Full</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="text-center mt-8">
+            <a href="contact.html" class="btn btn-lime">Book a Class &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ MEMBERSHIP ══════════════════════════════════════════ -->
+      <section class="section section-alt" aria-labelledby="membership-heading">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-label">Membership</span>
+            <h2 class="section-title" id="membership-heading">
+              Pick Your <span>Level</span>
+            </h2>
+            <p class="section-sub" style="margin: 0 auto">
+              No hidden fees. No long-term contracts unless you choose them.
+              Just honest pricing for serious training.
+            </p>
+          </div>
+
+          <div class="membership-grid">
+            <!-- Drop-In -->
+            <article
+              class="membership-card"
+              aria-label="Drop-In membership tier"
+            >
+              <p class="tier-name">Drop-In</p>
+              <p class="price"><sup>$</sup>25</p>
+              <p class="price-period">per day</p>
+              <ul>
+                <li>Single class access</li>
+                <li>All class types included</li>
+                <li>No commitment required</li>
+                <li>Coach-led session</li>
+                <li>Locker room access</li>
+              </ul>
+              <a href="contact.html" class="btn btn-outline">Book a Drop-In</a>
+            </article>
+
+            <!-- Unlimited (Featured) -->
+            <article
+              class="membership-card featured"
+              aria-label="Unlimited membership tier — most popular"
+            >
+              <span class="featured-badge">Most Popular</span>
+              <p class="tier-name">Unlimited</p>
+              <p class="price"><sup>$</sup>149</p>
+              <p class="price-period">per month</p>
+              <ul>
+                <li>Unlimited classes per month</li>
+                <li>All class types included</li>
+                <li>24/7 keycard gym access</li>
+                <li>Monthly progress check-ins</li>
+                <li>Members-only community app</li>
+                <li>10% off nutrition coaching</li>
+              </ul>
+              <a href="contact.html" class="btn btn-lime">Get Started</a>
+            </article>
+
+            <!-- Founders -->
+            <article
+              class="membership-card"
+              aria-label="Founders membership tier"
+            >
+              <p class="tier-name">Founders</p>
+              <p class="price"><sup>$</sup>99</p>
+              <p class="price-period">per month (annual)</p>
+              <ul>
+                <li>Unlimited classes per month</li>
+                <li>All class types included</li>
+                <li>24/7 keycard gym access</li>
+                <li>Priority class booking</li>
+                <li>Free quarterly nutrition session</li>
+                <li>Locked-in rate — never increases</li>
+              </ul>
+              <a href="contact.html" class="btn btn-outline"
+                >Claim Founders Rate</a
+              >
+            </article>
+          </div>
+
+          <p
+            class="text-center mt-8"
+            style="color: var(--color-gray); font-size: 0.88rem"
+          >
+            First class is always free.
+            <a href="contact.html" style="color: var(--color-lime)"
+              >Book your intro now &rarr;</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══ TESTIMONIALS ════════════════════════════════════════ -->
+      <section
+        class="section section-dark"
+        aria-labelledby="testimonials-heading"
+      >
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-label">Real Athletes. Real Results.</span>
+            <h2 class="section-title" id="testimonials-heading">
+              What Members <span>Say</span>
+            </h2>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "I tried six gyms before Ironclad. Nothing came close. Coach
+                Alex pushes you to your edge but never past it. I hit a 225 lb
+                clean and jerk eight months in — I still can't believe it."
+              </blockquote>
+              <div class="testimonial-author">
+                <img
+                  src="https://picsum.photos/48/48?random=20"
+                  alt="Marcus D., member"
+                />
+                <div>
+                  <p class="name">Marcus D.</p>
+                  <p class="role">Member since 2022 &bull; Lost 34 lbs</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "As a working mom with two kids, I needed a gym that respected
+                my time. The capped class sizes mean I actually get coached —
+                not just counted. The 5am crew has become my second family."
+              </blockquote>
+              <div class="testimonial-author">
+                <img
+                  src="https://picsum.photos/48/48?random=21"
+                  alt="Sarah K., member"
+                />
+                <div>
+                  <p class="name">Sarah K.</p>
+                  <p class="role">
+                    Member since 2021 &bull; Completed first Spartan Race
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "I came in barely able to do a box jump. Coach Maya broke down
+                every movement until it clicked. Twelve months later I podiumed
+                at a local throwdown. The programming here is elite."
+              </blockquote>
+              <div class="testimonial-author">
+                <img
+                  src="https://picsum.photos/48/48?random=22"
+                  alt="Derek P., member"
+                />
+                <div>
+                  <p class="name">Derek P.</p>
+                  <p class="role">
+                    Member since 2023 &bull; Local throwdown podium
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ INSTAGRAM MOCK ══════════════════════════════════════ -->
+      <section class="section section-alt" aria-labelledby="instagram-heading">
+        <div class="container">
+          <div class="instagram-header">
+            <div>
+              <span class="section-label">Follow Along</span>
+              <h2 class="section-title" id="instagram-heading">
+                @IroncladCrossfit<span>Denver</span>
+              </h2>
+            </div>
+            <a
+              href="#"
+              class="btn btn-outline"
+              aria-label="Follow Ironclad CrossFit on Instagram"
+              >Follow Us</a
+            >
+          </div>
+
+          <div
+            class="instagram-grid"
+            role="list"
+            aria-label="Instagram photo grid"
+          >
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 1"
+            >
+              <img
+                src="./images/tixonov_valentin-sport-4643404_1920.jpg"
+                alt="CrossFit athlete performing a snatch lift"
+              />
+            </a>
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 2"
+            >
+              <img
+                src="./images/tixonov_valentin-fitness-4111816_1920.jpg"
+                alt="Group class warming up on the gym floor"
+              />
+            </a>
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 3"
+            >
+              <img
+                src="./images/tacofleur-tyre-push-2141096_1920.jpg"
+                alt="Athlete completing a rope climb"
+              />
+            </a>
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 4"
+            >
+              <img
+                src="./images/karabulakastan-kettlebell-3293478_1920.jpg"
+                alt="Coach providing technique correction"
+              />
+            </a>
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 5"
+            >
+              <img
+                src="./images/naylafuego-workout-10020754_1920.jpg"
+                alt="Barbell setup on the lifting platform"
+              />
+            </a>
+            <a
+              href="#"
+              class="ig-item"
+              role="listitem"
+              aria-label="Instagram post 6"
+            >
+              <img
+                src="./images/karabulakastan-trx-3293471_1920.jpg"
+                alt="Members celebrating after a tough WOD"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CTA BANNER ══════════════════════════════════════════ -->
+      <section class="cta-banner" aria-label="Call to action">
+        <div class="container">
+          <h2>Ready to Start Your Journey?</h2>
+          <p>
+            Your first class is on us. No experience required. Just show up and
+            we'll handle the rest.
+          </p>
+          <a href="contact.html" class="btn btn-dark"
+            >Book Your Free Intro Class &rarr;</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="nav-logo"
+              >Ironclad <span>CrossFit</span></a
+            >
+            <p>
+              Denver's most dedicated CrossFit community. Capped classes, elite
+              coaches, and programming that delivers. Stronger than yesterday —
+              every single day.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h5>Navigate</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Programs</h5>
+            <ul>
+              <li><a href="services.html">CrossFit WOD</a></li>
+              <li><a href="services.html">Olympic Weightlifting</a></li>
+              <li><a href="services.html">Open Gym</a></li>
+              <li><a href="services.html">Nutrition Coaching</a></li>
+              <li><a href="services.html">Kids' Fitness</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <address>
+              4810 Brighton Blvd<br />
+              Denver, CO 80216<br /><br />
+              <a href="tel:+17205550341">(720) 555-0341</a><br />
+              <a href="mailto:train@ironcladcrossfitdenver.com"
+                >train@ironcladcrossfit<br />denver.com</a
+              ><br /><br />
+              Mon–Fri: 5am – 8pm<br />
+              Sat–Sun: 8am – 12pm
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ironclad CrossFit Denver. All rights reserved.</p>
+          <div class="footer-bottom__right">
+            <div class="payment-methods" aria-label="Accepted payment methods">
+              <span class="payment-label">We Accept</span>
+              <span class="payment-icon" title="Cash"
+                ><i class="bi bi-cash"></i
+              ></span>
+              <span class="payment-icon" title="Credit & Debit Cards"
+                ><i class="bi bi-credit-card-2-front"></i
+              ></span>
+            </div>
+            <div class="social-links" aria-label="Social media links">
+              <a href="#" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

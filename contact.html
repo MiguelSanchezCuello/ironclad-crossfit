@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Book Your Free Intro Class | Ironclad CrossFit</title>
+  <meta name="description" content="Book your free intro class at Ironclad CrossFit Denver. No experience needed. Located at 4810 Brighton Blvd, Denver CO 80216. Call (720) 555-0341." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-contact">
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo" aria-label="Ironclad CrossFit Home">
+          Ironclad <span>CrossFit</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="contact.html" class="btn btn-lime nav-cta">Book Intro Class</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-lime">Book Intro Class</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="ct-label">Get Started</p>
+        <h1 class="page-hero__title">Your First Class<br /><span class="text-lime">Is On Us</span></h1>
+        <p class="page-hero__sub">Fill out the form below and we'll get you booked in for a free 60-minute intro class. No experience needed. Zero pressure.</p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTACT SECTION -->
+    <section class="ct-section ct-bg-dark">
+      <div class="container">
+        <div class="ct-two-col">
+
+          <!-- LEFT: FORM -->
+          <div class="ct-form-col">
+            <h2 class="ct-col-title">Book Your Free Intro</h2>
+            <p class="ct-col-sub">We'll reach out within 24 hours to confirm your spot and answer any questions.</p>
+
+            <form id="intro-form" class="ct-form" novalidate>
+              <div class="ct-form-row">
+                <div class="ct-field">
+                  <label for="firstName" class="ct-label-field">First Name <span class="ct-required" aria-label="required">*</span></label>
+                  <input type="text" id="firstName" name="firstName" class="ct-input" placeholder="Ryan" required autocomplete="given-name" />
+                </div>
+                <div class="ct-field">
+                  <label for="lastName" class="ct-label-field">Last Name <span class="ct-required" aria-label="required">*</span></label>
+                  <input type="text" id="lastName" name="lastName" class="ct-input" placeholder="Callahan" required autocomplete="family-name" />
+                </div>
+              </div>
+
+              <div class="ct-field">
+                <label for="email" class="ct-label-field">Email Address <span class="ct-required" aria-label="required">*</span></label>
+                <input type="email" id="email" name="email" class="ct-input" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+
+              <div class="ct-field">
+                <label for="phone" class="ct-label-field">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="ct-input" placeholder="(720) 555-0000" autocomplete="tel" />
+              </div>
+
+              <div class="ct-field">
+                <label for="experience" class="ct-label-field">CrossFit Experience Level <span class="ct-required" aria-label="required">*</span></label>
+                <select id="experience" name="experience" class="ct-select" required>
+                  <option value="" disabled selected>Select your level…</option>
+                  <option value="brand-new">Brand New — Never done CrossFit</option>
+                  <option value="some">Some Experience — Done a few classes</option>
+                  <option value="advanced">Advanced — Regular CrossFit athlete</option>
+                </select>
+              </div>
+
+              <div class="ct-field">
+                <label for="classTime" class="ct-label-field">Preferred Class Time <span class="ct-required" aria-label="required">*</span></label>
+                <select id="classTime" name="classTime" class="ct-select" required>
+                  <option value="" disabled selected>Select a time…</option>
+                  <option value="early-morning">Early Morning (5am – 7am)</option>
+                  <option value="midday">Midday (12pm)</option>
+                  <option value="evening">Evening (5pm – 7pm)</option>
+                  <option value="weekend">Weekend (Sat–Sun 8am – 12pm)</option>
+                </select>
+              </div>
+
+              <div class="ct-field">
+                <label for="hearAbout" class="ct-label-field">How Did You Hear About Us?</label>
+                <select id="hearAbout" name="hearAbout" class="ct-select">
+                  <option value="" disabled selected>Select one…</option>
+                  <option value="google">Google Search</option>
+                  <option value="instagram">Instagram</option>
+                  <option value="friend">Friend or Family</option>
+                  <option value="drove-past">Drove Past</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <button type="submit" class="ct-submit-btn">Claim My Free Intro Class</button>
+
+              <!-- Success Message (hidden until submit) -->
+              <div class="ct-success" id="formSuccess" hidden role="alert" aria-live="polite">
+                <div class="ct-success__icon" aria-hidden="true">&#x2713;</div>
+                <h3 class="ct-success__title">You're booked in!</h3>
+                <p class="ct-success__body">We've received your request and will reach out within 24 hours to confirm your free intro class. In the meantime, follow us on Instagram for daily WOD updates and community content.</p>
+                <p class="ct-success__addr">See you at the box — 4810 Brighton Blvd, Denver CO 80216</p>
+              </div>
+            </form>
+          </div>
+
+          <!-- RIGHT: INFO -->
+          <div class="ct-info-col">
+
+            <!-- Map placeholder -->
+            <div class="ct-map-placeholder" role="img" aria-label="Map location of Ironclad CrossFit at 4810 Brighton Blvd Denver CO">
+              <div class="ct-map-pin" aria-hidden="true">&#x1F4CD;</div>
+              <p class="ct-map-name">Ironclad CrossFit</p>
+              <p class="ct-map-addr">4810 Brighton Blvd, Denver CO 80216</p>
+              <a href="https://maps.google.com/?q=4810+Brighton+Blvd+Denver+CO+80216" target="_blank" rel="noopener noreferrer" class="ct-map-link">Open in Google Maps &rarr;</a>
+            </div>
+
+            <!-- Hours -->
+            <div class="ct-info-block">
+              <h3 class="ct-info-title">Gym Hours</h3>
+              <dl class="ct-hours">
+                <dt>Monday</dt><dd>5:00 am – 8:00 pm</dd>
+                <dt>Tuesday</dt><dd>5:00 am – 8:00 pm</dd>
+                <dt>Wednesday</dt><dd>5:00 am – 8:00 pm</dd>
+                <dt>Thursday</dt><dd>5:00 am – 8:00 pm</dd>
+                <dt>Friday</dt><dd>5:00 am – 8:00 pm</dd>
+                <dt>Saturday</dt><dd>8:00 am – 12:00 pm</dd>
+                <dt>Sunday</dt><dd>8:00 am – 12:00 pm</dd>
+              </dl>
+              <p class="ct-hours-note">Open Gym members: 24/7 keycard access is separate from staffed hours.</p>
+            </div>
+
+            <!-- Contact details -->
+            <div class="ct-info-block">
+              <h3 class="ct-info-title">Get in Touch</h3>
+              <ul class="ct-contact-list">
+                <li>
+                  <span class="ct-contact-icon" aria-hidden="true">&#x1F4DE;</span>
+                  <a href="tel:+17205550341">(720) 555-0341</a>
+                </li>
+                <li>
+                  <span class="ct-contact-icon" aria-hidden="true">&#x2709;&#xFE0F;</span>
+                  <a href="mailto:train@ironcladcrossfitdenver.com">train@ironcladcrossfitdenver.com</a>
+                </li>
+                <li>
+                  <span class="ct-contact-icon" aria-hidden="true">&#x1F4CD;</span>
+                  <address style="display:inline; font-style:normal;">4810 Brighton Blvd, Denver, CO 80216</address>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Parking note -->
+            <div class="ct-info-block ct-parking-block">
+              <h3 class="ct-info-title">Parking</h3>
+              <p class="ct-parking-text">Free parking lot on site. Enter from 48th Ave. Spots available directly in front of the building — you can't miss the Ironclad sign on the warehouse facade.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINI FAQ -->
+    <section class="ct-section ct-bg-darkgray">
+      <div class="container">
+        <div class="ct-faq-header">
+          <p class="ct-label">Quick Answers</p>
+          <h2 class="ct-faq-title">Before You Come In</h2>
+        </div>
+        <div class="ct-mini-faq">
+
+          <details class="ct-faq-item">
+            <summary class="ct-faq-question">How do I find you — is there parking?</summary>
+            <div class="ct-faq-answer">
+              <p>We're at 4810 Brighton Blvd, Denver CO 80216 — in the warehouse district just off I-70. Look for the large Ironclad CrossFit sign on the building facade. Enter the parking lot from 48th Ave; there's free on-site parking directly in front of the box. If you miss us the first time, just call (720) 555-0341 and we'll talk you in.</p>
+            </div>
+          </details>
+
+          <details class="ct-faq-item">
+            <summary class="ct-faq-question">What do I need to bring to my first class?</summary>
+            <div class="ct-faq-answer">
+              <p>Just three things: a water bottle, athletic clothes you can move in (shorts or leggings, a t-shirt), and athletic shoes with a flat or minimal heel — standard cross-trainers work great. Everything else — equipment, chalk, high-fives — we've got covered. You don't need to buy anything or be in any particular shape. Your coach will meet you exactly where you are.</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h5 class="footer-logo-text">Ironclad <span>CrossFit</span></h5>
+          <p>Denver's premier CrossFit community. Show up. Push hard. Get stronger.</p>
+          <address>
+            4810 Brighton Blvd<br />Denver, CO 80216<br /><br />
+            <a href="tel:+17205550341">(720) 555-0341</a><br />
+            <a href="mailto:train@ironcladcrossfitdenver.com">train@ironcladcrossfitdenver.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Programs &amp; Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Book Intro Class</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Programs</h5>
+          <ul>
+            <li><a href="services.html">CrossFit WOD</a></li>
+            <li><a href="services.html">Olympic Weightlifting</a></li>
+            <li><a href="services.html">Open Gym</a></li>
+            <li><a href="services.html">Nutrition Coaching</a></li>
+            <li><a href="services.html">Kids' Fitness</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <address>
+            4810 Brighton Blvd<br />Denver, CO 80216<br /><br />
+            <a href="tel:+17205550341">(720) 555-0341</a><br />
+            <a href="mailto:train@ironcladcrossfitdenver.com">train@ironcladcrossfitdenver.com</a><br /><br />
+            Mon–Fri: 5am – 8pm<br />Sat–Sun: 8am – 12pm
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ironclad CrossFit Denver. All rights reserved.</p>
+        <div class="footer-bottom__right">
+          <div class="payment-methods" aria-label="Accepted payment methods">
+            <span class="payment-label">We Accept</span>
+            <span class="payment-icon" title="Cash"><i class="bi bi-cash"></i></span>
+            <span class="payment-icon" title="Credit & Debit Cards"><i class="bi bi-credit-card-2-front"></i></span>
+          </div>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+
+  <style>
+    /* ── Contact page scoped styles ── */
+    .ct-label { color: #c8f135; text-transform: uppercase; letter-spacing: .15em; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .875rem; display: block; margin-bottom: .75rem; }
+    .ct-section { padding: 5rem 0; }
+    .ct-bg-dark { background: #1a1a1a; }
+    .ct-bg-darkgray { background: #2d2d2d; }
+
+    /* Two-col layout */
+    .ct-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+
+    /* Form column */
+    .ct-col-title { font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; font-weight: 900; text-transform: uppercase; color: #fff; margin: 0 0 .5rem; }
+    .ct-col-sub { color: #6b7280; margin-bottom: 2rem; line-height: 1.6; }
+    .ct-form { display: flex; flex-direction: column; gap: 1.25rem; }
+    .ct-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .ct-field { display: flex; flex-direction: column; gap: .4rem; }
+    .ct-label-field { color: #fff; font-size: .875rem; font-weight: 600; }
+    .ct-required { color: #c8f135; }
+    .ct-input, .ct-select { background: #2d2d2d; border: 1px solid #444; border-radius: 6px; color: #fff; font-family: 'Inter', sans-serif; font-size: .95rem; padding: .7rem 1rem; transition: border-color .2s, box-shadow .2s; width: 100%; box-sizing: border-box; appearance: none; -webkit-appearance: none; }
+    .ct-input::placeholder { color: #555; }
+    .ct-input:focus, .ct-select:focus { outline: none; border-color: #c8f135; box-shadow: 0 0 0 3px rgba(200,241,53,.15); }
+    .ct-select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c8f135' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; background-size: 12px; padding-right: 2.5rem; cursor: pointer; }
+    .ct-select option { background: #2d2d2d; color: #fff; }
+    .ct-submit-btn { background: #c8f135; color: #1a1a1a; border: none; border-radius: 6px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: .9rem 2rem; cursor: pointer; transition: opacity .2s, transform .1s; margin-top: .5rem; }
+    .ct-submit-btn:hover { opacity: .88; }
+    .ct-submit-btn:active { transform: scale(.98); }
+
+    /* Success message */
+    .ct-success { background: #1e2a0a; border: 2px solid #c8f135; border-radius: 8px; padding: 2rem; text-align: center; margin-top: 1rem; }
+    .ct-success[hidden] { display: none; }
+    .ct-success__icon { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; background: #c8f135; color: #1a1a1a; font-size: 1.5rem; font-weight: 900; border-radius: 50%; margin-bottom: 1rem; }
+    .ct-success__title { font-family: 'Barlow Condensed', sans-serif; font-size: 1.75rem; font-weight: 900; text-transform: uppercase; color: #c8f135; margin: 0 0 .75rem; }
+    .ct-success__body { color: #6b7280; line-height: 1.7; margin-bottom: .75rem; }
+    .ct-success__addr { color: #fff; font-weight: 600; font-size: .9rem; }
+
+    /* Info column */
+    .ct-map-placeholder { background: #2d2d2d; border-radius: 8px; width: 100%; height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem; text-align: center; padding: 1.5rem; box-sizing: border-box; margin-bottom: 1.5rem; }
+    .ct-map-pin { font-size: 2rem; }
+    .ct-map-name { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 900; text-transform: uppercase; color: #fff; margin: 0; }
+    .ct-map-addr { color: #6b7280; font-size: .9rem; margin: .1rem 0 .6rem; }
+    .ct-map-link { color: #c8f135; font-size: .85rem; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; }
+    .ct-map-link:hover { text-decoration: underline; }
+
+    .ct-info-block { margin-bottom: 1.75rem; }
+    .ct-info-title { font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; font-weight: 900; text-transform: uppercase; color: #c8f135; margin: 0 0 .85rem; letter-spacing: .08em; }
+    .ct-hours { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1.5rem; margin: 0; }
+    .ct-hours dt { color: #fff; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+    .ct-hours dd { color: #6b7280; font-size: .9rem; margin: 0; }
+    .ct-hours-note { color: #6b7280; font-size: .8rem; margin-top: .75rem; font-style: italic; }
+
+    .ct-contact-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .75rem; }
+    .ct-contact-list li { display: flex; align-items: flex-start; gap: .75rem; }
+    .ct-contact-icon { font-size: 1rem; flex-shrink: 0; margin-top: .1rem; }
+    .ct-contact-list a { color: #6b7280; text-decoration: none; transition: color .2s; word-break: break-all; }
+    .ct-contact-list a:hover { color: #c8f135; }
+
+    .ct-parking-block { background: rgba(200,241,53,.06); border-left: 3px solid #c8f135; padding: 1rem 1.25rem; border-radius: 0 6px 6px 0; }
+    .ct-parking-text { color: #6b7280; line-height: 1.7; margin: 0; font-size: .9rem; }
+
+    /* Mini FAQ */
+    .ct-faq-header { text-align: center; margin-bottom: 2.5rem; }
+    .ct-faq-title { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; text-transform: uppercase; color: #fff; margin: 0; }
+    .ct-mini-faq { max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 1px; }
+    .ct-faq-item { background: #1a1a1a; border-radius: 6px; overflow: hidden; }
+    .ct-faq-question { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 1.5rem; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 700; text-transform: uppercase; color: #fff; letter-spacing: .05em; transition: color .2s; }
+    .ct-faq-question::-webkit-details-marker { display: none; }
+    .ct-faq-question::after { content: '+'; color: #c8f135; font-size: 1.5rem; font-weight: 900; line-height: 1; flex-shrink: 0; margin-left: 1rem; }
+    details[open] .ct-faq-question { color: #c8f135; }
+    details[open] .ct-faq-question::after { content: '−'; }
+    .ct-faq-answer { padding: 0 1.5rem 1.25rem; }
+    .ct-faq-answer p { color: #6b7280; line-height: 1.75; margin: 0; }
+
+    @media (max-width: 900px) {
+      .ct-two-col { grid-template-columns: 1fr; gap: 3rem; }
+    }
+    @media (max-width: 560px) {
+      .ct-form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script>
+    (function () {
+      const form = document.getElementById('intro-form');
+      const successMsg = document.getElementById('formSuccess');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // Basic validation check
+        const required = form.querySelectorAll('[required]');
+        let valid = true;
+        required.forEach(function (field) {
+          if (!field.value.trim()) {
+            valid = false;
+            field.style.borderColor = '#ff4d4d';
+            field.addEventListener('input', function () {
+              field.style.borderColor = '';
+            }, { once: true });
+          }
+        });
+
+        if (!valid) return;
+
+        // Show success, hide form fields
+        form.querySelectorAll('.ct-field, .ct-form-row, .ct-submit-btn').forEach(function (el) {
+          el.style.display = 'none';
+        });
+        successMsg.removeAttribute('hidden');
+        successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    })();
+  </script>
+
+</body>
+</html>

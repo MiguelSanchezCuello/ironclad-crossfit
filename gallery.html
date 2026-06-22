@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Ironclad CrossFit Denver</title>
+    <meta
+      name="description"
+      content="See the Ironclad CrossFit box, our community in action, member transformations, and events. Denver's #1 CrossFit gym on Brighton Blvd."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-gallery">
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+          <a
+            href="index.html"
+            class="nav-logo"
+            aria-label="Ironclad CrossFit Home"
+          >
+            Ironclad <span>CrossFit</span>
+          </a>
+          <ul class="nav-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-lime nav-cta"
+                >Book Intro Class</a
+              >
+            </li>
+          </ul>
+          <button
+            class="hamburger"
+            aria-label="Toggle mobile menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+      <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-lime">Book Intro Class</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- PAGE HERO -->
+      <section class="page-hero">
+        <div class="container">
+          <p class="gl-label">Photos</p>
+          <h1 class="page-hero__title">
+            The Box. The People.<br /><span class="text-lime">The Work.</span>
+          </h1>
+          <p class="page-hero__sub">
+            A look inside Ironclad CrossFit — our facility, our community, and
+            the results we build together.
+          </p>
+        </div>
+      </section>
+
+      <!-- GALLERY SECTION -->
+      <section class="gl-section gl-bg-dark">
+        <div class="container">
+          <!-- Filter Tabs -->
+          <div
+            class="gl-filters"
+            role="tablist"
+            aria-label="Filter gallery by category"
+          >
+            <button
+              class="gl-filter-btn gl-filter-btn--active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+            >
+              All
+            </button>
+            <button
+              class="gl-filter-btn"
+              data-filter="box"
+              role="tab"
+              aria-selected="false"
+            >
+              The Box
+            </button>
+            <button
+              class="gl-filter-btn"
+              data-filter="classes"
+              role="tab"
+              aria-selected="false"
+            >
+              Classes
+            </button>
+            <button
+              class="gl-filter-btn"
+              data-filter="transformations"
+              role="tab"
+              aria-selected="false"
+            >
+              Transformations
+            </button>
+            <button
+              class="gl-filter-btn"
+              data-filter="events"
+              role="tab"
+              aria-selected="false"
+            >
+              Events
+            </button>
+          </div>
+
+          <!-- Photo Grid -->
+          <div class="gl-grid" id="galleryGrid" role="list">
+            <!-- Box photos -->
+            <figure class="gl-item" data-category="box" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Main Training Floor"
+                data-src="./images/karabulakastan-trx-3293471_1920.jpg"
+                data-alt="Main Training Floor"
+              >
+                <img
+                  src="./images/karabulakastan-trx-3293471_1920.jpg"
+                  alt="Main Training Floor — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Main Training Floor</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="box" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Barbell Rack"
+                data-src="./images/adjooy-ai-generated-9730540_1920.jpg"
+                data-alt="Barbell Rack"
+              >
+                <img
+                  src="./images/adjooy-ai-generated-9730540_1920.jpg"
+                  alt="Barbell Rack — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Barbell Rack</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="box" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Rig and Pull-up Bars"
+                data-src="./images/gabin_vallet-workout-5914643_1920.jpg"
+                data-alt="Rig and Pull-up Bars"
+              >
+                <img
+                  src="./images/gabin_vallet-workout-5914643_1920.jpg"
+                  alt="Rig and Pull-up Bars — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Rig &amp; Pull-up Bars</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="box" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Entrance"
+                data-src="./images/gymer_jason-crossfit-1126999_1920.jpg"
+                data-alt="Entrance"
+              >
+                <img
+                  src="./images/gymer_jason-crossfit-1126999_1920.jpg"
+                  alt="Entrance — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Entrance</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <!-- Classes photos -->
+            <figure class="gl-item" data-category="classes" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Morning WOD Class"
+                data-src="./images/ichigo121212-crossfit-534615_1920.jpg"
+                data-alt="Morning WOD Class"
+              >
+                <img
+                  src="./images/ichigo121212-crossfit-534615_1920.jpg"
+                  alt="Morning WOD Class in action — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Morning WOD Class</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="classes" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Olympic Lifting Session"
+                data-src="./images/karabulakastan-kettlebell-3290303_1920.jpg"
+                data-alt="Olympic Lifting Session"
+              >
+                <img
+                  src="./images/karabulakastan-kettlebell-3290303_1920.jpg"
+                  alt="Olympic Lifting Session — Ironclad CrossFit Barbell Club"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Olympic Lifting Session</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="classes" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Kids' Saturday Program"
+                data-src="./images/karabulakastan-kettlebell-3293478_1920.jpg"
+                data-alt="Kids' Saturday Program"
+              >
+                <img
+                  src="./images/karabulakastan-kettlebell-3293478_1920.jpg"
+                  alt="Kids' Saturday Fitness Program — Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Kids' Saturday Program</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <!-- Transformation photos -->
+            <figure
+              class="gl-item"
+              data-category="transformations"
+              role="listitem"
+            >
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Member Before — Week 1"
+                data-src="./images/naylafuego-workout-10020754_1920.jpg"
+                data-alt="Member Before — Week 1"
+              >
+                <img
+                  src="./images/naylafuego-workout-10020754_1920.jpg"
+                  alt="Member transformation — Before, Week 1 at Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Member Before — Week 1</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure
+              class="gl-item"
+              data-category="transformations"
+              role="listitem"
+            >
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Member After — 6 Months"
+                data-src="./images/jonatfvr-gym-6805282_1920.jpg"
+                data-alt="Member After — 6 Months"
+              >
+                <img
+                  src="./images/jonatfvr-gym-6805282_1920.jpg"
+                  alt="Member transformation — After 6 months at Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Member After — 6 Months</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure
+              class="gl-item"
+              data-category="transformations"
+              role="listitem"
+            >
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: 12-Month Transformation"
+                data-src="./images/tacofleur-tyre-push-2141096_1920.jpg"
+                data-alt="12-Month Transformation"
+              >
+                <img
+                  src="./images/tacofleur-tyre-push-2141096_1920.jpg"
+                  alt="12-month member transformation at Ironclad CrossFit"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">12-Month Transformation</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <!-- Events photos -->
+            <figure class="gl-item" data-category="events" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Ironclad Open Competition"
+                data-src="./images/tixonov_valentin-sport-4643404_1920.jpg"
+                data-alt="Ironclad Open Competition"
+              >
+                <img
+                  src="./images/tixonov_valentin-sport-4643404_1920.jpg"
+                  alt="Ironclad Open in-house competition — Ironclad CrossFit Denver"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption"
+                    >Ironclad Open Competition</span
+                  >
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+
+            <figure class="gl-item" data-category="events" role="listitem">
+              <button
+                class="gl-item__btn"
+                aria-label="Open photo: Community BBQ"
+                data-src="./images/tixonov_valentin-fitness-4111816_1920.jpg"
+                data-alt="Community BBQ"
+              >
+                <img
+                  src="./images/tixonov_valentin-fitness-4111816_1920.jpg"
+                  alt="Community BBQ event — Ironclad CrossFit Denver"
+                  loading="lazy"
+                />
+                <div class="gl-item__overlay">
+                  <span class="gl-item__caption">Community BBQ</span>
+                  <span class="gl-item__expand" aria-hidden="true"
+                    >&#x2196;</span
+                  >
+                </div>
+              </button>
+            </figure>
+          </div>
+
+          <p class="gl-empty-msg" id="glEmptyMsg" style="display: none">
+            No photos in this category yet. Check back soon!
+          </p>
+        </div>
+      </section>
+
+      <!-- BEFORE / AFTER CALLOUT -->
+      <section class="gl-section gl-bg-darkgray">
+        <div class="container">
+          <div class="gl-ba-header">
+            <p class="gl-label">Real Results</p>
+            <h2 class="gl-section-title">
+              Transformations That Speak for Themselves
+            </h2>
+            <p class="gl-ba-sub">
+              Consistency beats intensity every time. These are the results of
+              showing up, listening to your coaches, and trusting the process.
+              Your turn.
+            </p>
+          </div>
+          <div class="gl-ba-block">
+            <div class="gl-ba-side">
+              <img
+                src="./images/outsideclick-woman-5985830_1920.jpg"
+                alt="Member before transformation — Week 1"
+                loading="lazy"
+                class="gl-ba-img"
+              />
+              <div class="gl-ba-tag">Before · Week 1</div>
+            </div>
+            <div class="gl-ba-arrow" aria-hidden="true">&#x2192;</div>
+            <div class="gl-ba-side">
+              <img
+                src="./images/safary248-ai-generated-8662586_1920.jpg"
+                alt="Member after 12-month transformation"
+                loading="lazy"
+                class="gl-ba-img"
+              />
+              <div class="gl-ba-tag gl-ba-tag--after">After · 12 Months</div>
+            </div>
+          </div>
+          <div class="gl-ba-cta">
+            <p>
+              This could be your story. Start with a free intro class — no
+              experience required.
+            </p>
+            <a href="contact.html" class="gl-btn-lime">Book My Free Intro</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="gl-section gl-bg-dark gl-text-center">
+        <div class="container">
+          <h2 class="gl-section-title">Come See It for Yourself</h2>
+          <p class="gl-cta-sub">
+            No photos do it justice. Walk through the door, feel the energy,
+            meet the coaches. First class is always free.
+          </p>
+          <a href="contact.html" class="gl-btn-lime gl-btn-lg"
+            >Claim My Free Intro Class</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div
+      class="gl-lightbox"
+      id="glLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo lightbox"
+      hidden
+    >
+      <div class="gl-lightbox__backdrop" id="glLightboxBackdrop"></div>
+      <div class="gl-lightbox__content">
+        <button
+          class="gl-lightbox__close"
+          id="glLightboxClose"
+          aria-label="Close lightbox"
+        >
+          &times;
+        </button>
+        <button
+          class="gl-lightbox__prev"
+          id="glLightboxPrev"
+          aria-label="Previous photo"
+        >
+          &#x2190;
+        </button>
+        <img src="" alt="" id="glLightboxImg" class="gl-lightbox__img" />
+        <p id="glLightboxCaption" class="gl-lightbox__caption"></p>
+        <button
+          class="gl-lightbox__next"
+          id="glLightboxNext"
+          aria-label="Next photo"
+        >
+          &#x2192;
+        </button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h5 class="footer-logo-text">Ironclad <span>CrossFit</span></h5>
+            <p>
+              Denver's premier CrossFit community. Show up. Push hard. Get
+              stronger.
+            </p>
+            <address>
+              4810 Brighton Blvd<br />Denver, CO 80216<br /><br />
+              <a href="tel:+17205550341">(720) 555-0341</a><br />
+              <a href="mailto:train@ironcladcrossfitdenver.com"
+                >train@ironcladcrossfitdenver.com</a
+              >
+            </address>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Programs &amp; Pricing</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Book Intro Class</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Programs</h5>
+            <ul>
+              <li><a href="services.html">CrossFit WOD</a></li>
+              <li><a href="services.html">Olympic Weightlifting</a></li>
+              <li><a href="services.html">Open Gym</a></li>
+              <li><a href="services.html">Nutrition Coaching</a></li>
+              <li><a href="services.html">Kids' Fitness</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <address>
+              4810 Brighton Blvd<br />Denver, CO 80216<br /><br />
+              <a href="tel:+17205550341">(720) 555-0341</a><br />
+              <a href="mailto:train@ironcladcrossfitdenver.com"
+                >train@ironcladcrossfitdenver.com</a
+              ><br /><br />
+              Mon–Fri: 5am – 8pm<br />Sat–Sun: 8am – 12pm
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ironclad CrossFit Denver. All rights reserved.</p>
+          <div class="footer-bottom__right">
+            <div class="payment-methods" aria-label="Accepted payment methods">
+              <span class="payment-label">We Accept</span>
+              <span class="payment-icon" title="Cash"
+                ><i class="bi bi-cash"></i
+              ></span>
+              <span class="payment-icon" title="Credit & Debit Cards"
+                ><i class="bi bi-credit-card-2-front"></i
+              ></span>
+            </div>
+            <div class="social-links" aria-label="Social media links">
+              <a href="#" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+
+    <style>
+      /* ── Gallery page scoped styles ── */
+      .gl-label {
+        color: #c8f135;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: 0.875rem;
+        display: block;
+        margin-bottom: 0.75rem;
+      }
+      .gl-section {
+        padding: 5rem 0;
+      }
+      .gl-bg-dark {
+        background: #1a1a1a;
+      }
+      .gl-bg-darkgray {
+        background: #2d2d2d;
+      }
+      .gl-text-center {
+        text-align: center;
+      }
+      .gl-section-title {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 900;
+        text-transform: uppercase;
+        color: #fff;
+        margin: 0 0 1rem;
+        line-height: 1.1;
+      }
+
+      /* Filters */
+      .gl-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-bottom: 2.5rem;
+      }
+      .gl-filter-btn {
+        background: transparent;
+        border: 1px solid #444;
+        color: #6b7280;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        letter-spacing: 0.07em;
+        padding: 0.5rem 1.25rem;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .gl-filter-btn:hover {
+        border-color: #c8f135;
+        color: #c8f135;
+      }
+      .gl-filter-btn--active {
+        background: #c8f135;
+        border-color: #c8f135;
+        color: #1a1a1a;
+      }
+
+      /* Grid */
+      .gl-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+      }
+      .gl-item {
+        margin: 0;
+        overflow: hidden;
+        border-radius: 6px;
+      }
+      .gl-item[hidden] {
+        display: none;
+      }
+      .gl-item__btn {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        display: block;
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 4/3;
+      }
+      .gl-item__btn img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+      }
+      .gl-item__btn:hover img {
+        transform: scale(1.05);
+      }
+      .gl-item__overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.7) 0%,
+          transparent 50%
+        );
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding: 1rem;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .gl-item__btn:hover .gl-item__overlay,
+      .gl-item__btn:focus .gl-item__overlay {
+        opacity: 1;
+      }
+      .gl-item__caption {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        color: #fff;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+      .gl-item__expand {
+        color: #c8f135;
+        font-size: 1.25rem;
+      }
+      .gl-empty-msg {
+        text-align: center;
+        color: #6b7280;
+        padding: 3rem 0;
+      }
+
+      /* Before / After */
+      .gl-ba-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+      .gl-ba-sub {
+        color: #6b7280;
+        max-width: 560px;
+        margin: 0 auto;
+        line-height: 1.7;
+      }
+      .gl-ba-block {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        max-width: 900px;
+        margin: 0 auto 2.5rem;
+      }
+      .gl-ba-side {
+        flex: 1;
+        position: relative;
+      }
+      .gl-ba-img {
+        width: 100%;
+        border-radius: 8px;
+        display: block;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .gl-ba-tag {
+        position: absolute;
+        bottom: 1rem;
+        left: 1rem;
+        background: rgba(0, 0, 0, 0.75);
+        color: #fff;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        padding: 0.3rem 0.75rem;
+        border-radius: 4px;
+        border-left: 3px solid #6b7280;
+      }
+      .gl-ba-tag--after {
+        border-left-color: #c8f135;
+        color: #c8f135;
+      }
+      .gl-ba-arrow {
+        font-size: 3rem;
+        color: #c8f135;
+        font-weight: 900;
+        flex-shrink: 0;
+      }
+      .gl-ba-cta {
+        text-align: center;
+      }
+      .gl-ba-cta p {
+        color: #6b7280;
+        margin-bottom: 1.25rem;
+      }
+      .gl-btn-lime {
+        display: inline-block;
+        background: #c8f135;
+        color: #1a1a1a;
+        border-radius: 4px;
+        padding: 0.65rem 1.5rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+        text-decoration: none;
+        letter-spacing: 0.05em;
+        transition: opacity 0.2s;
+      }
+      .gl-btn-lime:hover {
+        opacity: 0.85;
+      }
+      .gl-btn-lg {
+        font-size: 1.1rem;
+        padding: 0.9rem 2.25rem;
+      }
+      .gl-cta-sub {
+        color: #6b7280;
+        max-width: 520px;
+        margin: 0 auto 2rem;
+        font-size: 1.1rem;
+      }
+
+      /* Lightbox */
+      .gl-lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .gl-lightbox[hidden] {
+        display: none;
+      }
+      .gl-lightbox__backdrop {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.92);
+        cursor: pointer;
+      }
+      .gl-lightbox__content {
+        position: relative;
+        z-index: 1;
+        max-width: 90vw;
+        max-height: 90vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+      .gl-lightbox__img {
+        max-width: 100%;
+        max-height: 80vh;
+        border-radius: 6px;
+        display: block;
+        object-fit: contain;
+      }
+      .gl-lightbox__caption {
+        color: #fff;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 1rem;
+        letter-spacing: 0.08em;
+        margin: 0;
+      }
+      .gl-lightbox__close {
+        position: absolute;
+        top: -2.5rem;
+        right: 0;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 2rem;
+        cursor: pointer;
+        line-height: 1;
+        padding: 0.25rem 0.5rem;
+      }
+      .gl-lightbox__close:hover {
+        color: #c8f135;
+      }
+      .gl-lightbox__prev,
+      .gl-lightbox__next {
+        position: fixed;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0, 0, 0, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: #fff;
+        font-size: 1.75rem;
+        cursor: pointer;
+        padding: 0.5rem 0.9rem;
+        border-radius: 4px;
+        transition:
+          background 0.2s,
+          color 0.2s;
+        z-index: 2;
+      }
+      .gl-lightbox__prev {
+        left: 1rem;
+      }
+      .gl-lightbox__next {
+        right: 1rem;
+      }
+      .gl-lightbox__prev:hover,
+      .gl-lightbox__next:hover {
+        background: #c8f135;
+        color: #1a1a1a;
+      }
+
+      @media (max-width: 900px) {
+        .gl-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gl-ba-block {
+          flex-direction: column;
+        }
+        .gl-ba-arrow {
+          transform: rotate(90deg);
+          font-size: 2rem;
+        }
+      }
+      @media (max-width: 480px) {
+        .gl-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
+    <script>
+      (function () {
+        // ── Gallery filter ──────────────────────────────────────────
+        const filterBtns = document.querySelectorAll(".gl-filter-btn");
+        const items = document.querySelectorAll(".gl-item");
+        const emptyMsg = document.getElementById("glEmptyMsg");
+
+        filterBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const filter = btn.dataset.filter;
+
+            filterBtns.forEach(function (b) {
+              b.classList.remove("gl-filter-btn--active");
+              b.setAttribute("aria-selected", "false");
+            });
+            btn.classList.add("gl-filter-btn--active");
+            btn.setAttribute("aria-selected", "true");
+
+            let visible = 0;
+            items.forEach(function (item) {
+              const match =
+                filter === "all" || item.dataset.category === filter;
+              if (match) {
+                item.removeAttribute("hidden");
+                visible++;
+              } else {
+                item.setAttribute("hidden", "");
+              }
+            });
+
+            emptyMsg.style.display = visible === 0 ? "block" : "none";
+          });
+        });
+
+        // ── Lightbox ────────────────────────────────────────────────
+        const lightbox = document.getElementById("glLightbox");
+        const lbImg = document.getElementById("glLightboxImg");
+        const lbCaption = document.getElementById("glLightboxCaption");
+        const lbClose = document.getElementById("glLightboxClose");
+        const lbBackdrop = document.getElementById("glLightboxBackdrop");
+        const lbPrev = document.getElementById("glLightboxPrev");
+        const lbNext = document.getElementById("glLightboxNext");
+
+        let currentIndex = -1;
+        let visibleItems = [];
+
+        function getVisibleItems() {
+          return Array.from(items).filter(function (i) {
+            return !i.hasAttribute("hidden");
+          });
+        }
+
+        function openLightbox(index) {
+          visibleItems = getVisibleItems();
+          currentIndex = index;
+          const btn = visibleItems[currentIndex].querySelector(".gl-item__btn");
+          lbImg.src = btn.dataset.src;
+          lbImg.alt = btn.dataset.alt;
+          lbCaption.textContent = btn.dataset.alt;
+          lightbox.removeAttribute("hidden");
+          document.body.style.overflow = "hidden";
+          lbClose.focus();
+        }
+
+        function closeLightbox() {
+          lightbox.setAttribute("hidden", "");
+          document.body.style.overflow = "";
+          lbImg.src = "";
+        }
+
+        function navigate(dir) {
+          visibleItems = getVisibleItems();
+          currentIndex =
+            (currentIndex + dir + visibleItems.length) % visibleItems.length;
+          const btn = visibleItems[currentIndex].querySelector(".gl-item__btn");
+          lbImg.src = btn.dataset.src;
+          lbImg.alt = btn.dataset.alt;
+          lbCaption.textContent = btn.dataset.alt;
+        }
+
+        items.forEach(function (item, i) {
+          item
+            .querySelector(".gl-item__btn")
+            .addEventListener("click", function () {
+              visibleItems = getVisibleItems();
+              const vi = visibleItems.indexOf(item);
+              openLightbox(vi);
+            });
+        });
+
+        lbClose.addEventListener("click", closeLightbox);
+        lbBackdrop.addEventListener("click", closeLightbox);
+        lbPrev.addEventListener("click", function () {
+          navigate(-1);
+        });
+        lbNext.addEventListener("click", function () {
+          navigate(1);
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (lightbox.hasAttribute("hidden")) return;
+          if (e.key === "Escape") closeLightbox();
+          if (e.key === "ArrowLeft") navigate(-1);
+          if (e.key === "ArrowRight") navigate(1);
+        });
+      })();
+    </script>
+  </body>
+</html>
